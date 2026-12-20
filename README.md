@@ -94,13 +94,13 @@ Live application for exam preparation and learning management
 - **Java Spring Framework** — Building enterprise-grade applications
 - **Kubernetes** — Advanced container orchestration and deployment strategies
 
----
+<!-- ---
 
 ## 📊 GitHub Stats
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=polanty&show_icons=true&theme=radical&count_private=true)
 
----
+--- -->
 
 ## 🔗 Connect With Me
 
